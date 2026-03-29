@@ -603,3 +603,13 @@ The `mobalytics-cookie.spec.ts` tests use raw `page.goto()` intentionally. All o
 | CI run time        | **~9 min** (sharded, Chromium)  |
 
 Happy Testing! 🎉
+
+  <p align="center">
+     <b>Made by Suresh Babu S </b>
+   </p>
+
+  ---
+
+  <p align="center" style="color: #888; font-size: 0.95em;">
+    <b>For questions, contributions, or support, please contact.:- 8073372170 -  Suresh Babu S</b>
+  </p>
